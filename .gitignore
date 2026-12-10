@@ -1,0 +1,10 @@
+*.class
+*.log
+.idea/
+.vscode/
+*.iml
+out/
+bin/
+*.dat
+.compile-check/
+
